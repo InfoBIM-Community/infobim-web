@@ -1,0 +1,18 @@
+/* When JavaScript is off, the section links stay visible on small screens. */
+
+@media (max-width: 959px) {
+  .menu-btn { display: none !important; }
+
+  .nav {
+    display: flex !important;
+    position: static !important;
+    width: 100%;
+    flex-direction: column;
+    margin-left: 0;
+    padding-bottom: 12px;
+  }
+
+  .header-cta { display: none !important; }
+
+  .nav-cta { display: inline-flex !important; }
+}
