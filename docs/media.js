@@ -29,9 +29,9 @@ var INFOBIM_MEDIA = [
     type: "youtube",
     src: "https://www.youtube.com/watch?v=ZN7RBcjkqV4",
     caption: {
-      pt: "F.E.L.A. · openBIM Hackathon 2026 — Exemplo real: IA trabalhando com padrões abertos e verificação determinística num problema de engenharia.",
-      en: "F.E.L.A. · openBIM Hackathon 2026 — Real example: AI working with open standards and deterministic checking on an engineering problem.",
-      es: "F.E.L.A. · openBIM Hackathon 2026 — Ejemplo real: IA trabajando con estándares abiertos y verificación determinista en un problema de ingeniería."
+      pt: "F.E.L.A. · openBIM Hackathon 2026 - Exemplo real: IA trabalhando com padrões abertos e verificação determinística num problema de engenharia.",
+      en: "F.E.L.A. · openBIM Hackathon 2026 - Real example: AI working with open standards and deterministic checking on an engineering problem.",
+      es: "F.E.L.A. · openBIM Hackathon 2026 - Ejemplo real: IA trabajando con estándares abiertos y verificación determinista en un problema de ingeniería."
     }
   }
 ];

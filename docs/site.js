@@ -4,15 +4,15 @@
     meta: {
       pt: {
         title: "InfoBIM combina, organiza e confere os dados da sua obra",
-        description: "O InfoBIM reúne os arquivos de todos os projetistas num só projeto — modelos, plantas, PDFs, fotos e planilhas —, organiza cada elemento por disciplina e confere o que o contrato pede."
+        description: "O InfoBIM reúne os arquivos de todos os projetistas num só projeto - modelos, plantas, PDFs, fotos e planilhas -, organiza cada elemento por disciplina e confere o que o contrato pede."
       },
       en: {
         title: "InfoBIM combines, organizes and checks the data of your construction project",
-        description: "InfoBIM brings files from every designer into one project — models, drawings, PDFs, photos and spreadsheets — organizes each element by discipline and checks what the contract asks for."
+        description: "InfoBIM brings files from every designer into one project - models, drawings, PDFs, photos and spreadsheets - organizes each element by discipline and checks what the contract asks for."
       },
       es: {
         title: "InfoBIM combina, organiza y comprueba los datos de su obra",
-        description: "InfoBIM reúne los archivos de todos los proyectistas en un solo proyecto — modelos, planos, PDFs, fotos y planillas —, organiza cada elemento por disciplina y comprueba lo que pide el contrato."
+        description: "InfoBIM reúne los archivos de todos los proyectistas en un solo proyecto - modelos, planos, PDFs, fotos y planillas -, organiza cada elemento por disciplina y comprueba lo que pide el contrato."
       }
     },
     pt: {
@@ -99,7 +99,7 @@
       "d7.body": "Tarefas, metas e marcos ligados ao projeto.",
       "found.title": "Construído sobre bases abertas",
       "found.c1.title": "Código aberto",
-      "found.c1.body": "O núcleo do InfoBIM é software livre, desenvolvido de forma aberta. Você pode rodar localmente ou conectar a um provedor remoto — hoje o provedor disponível é o",
+      "found.c1.body": "O núcleo do InfoBIM é software livre, desenvolvido de forma aberta. Você pode rodar localmente ou conectar a um provedor remoto - hoje o provedor disponível é o",
       "found.c2.title": "Padrões abertos",
       "found.c2.body": "Os arquivos da sua obra permanecem em padrões abertos internacionais, sem depender de formato proprietário.",
       "found.c3.title": "Sem aprisionamento",
@@ -107,7 +107,7 @@
       "start.title": "Começar",
       "start.lead": "No navegador, ou na sua máquina.",
       "start.online.title": "Usar online",
-      "start.online.body": "No navegador, sem instalar nada. O uso remoto depende de um provedor — hoje o provedor disponível é o",
+      "start.online.body": "No navegador, sem instalar nada. O uso remoto depende de um provedor - hoje o provedor disponível é o",
       "start.online.action": "Abrir o app",
       "start.local.title": "Usar local",
       "start.local.body": "Na sua máquina, com os arquivos no seu computador.",
@@ -120,7 +120,7 @@
       "start.colab.action": "Abrir o notebook",
       "faq.title": "Perguntas frequentes",
       "faq.q1": "Qual a diferença entre usar online e usar localmente?",
-      "faq.a1": "No uso local (infobim.me), tudo roda direto na sua máquina, sem enviar os arquivos da obra para nenhum servidor — e dá para automatizar em Python com pip install infobim. No uso online (infobim.cloud), o projeto se conecta a um provedor remoto. Hoje o provedor disponível é o",
+      "faq.a1": "No uso local (infobim.me), tudo roda direto na sua máquina, sem enviar os arquivos da obra para nenhum servidor - e dá para automatizar em Python com pip install infobim. No uso online (infobim.cloud), o projeto se conecta a um provedor remoto. Hoje o provedor disponível é o",
       "faq.q2": "Preciso comprar licença de software de modelagem para usar o InfoBIM?",
       "faq.a2": "Não. Cada projetista continua trabalhando no programa que já usa e entrega os arquivos normalmente. A gerenciadora abre, combina, visualiza e confere tudo no InfoBIM sem depender de licenças de modelagem.",
       "faq.q3": "Quais arquivos da obra posso reunir no mesmo projeto?",
@@ -128,7 +128,7 @@
       "faq.q4": "O que acontece com os arquivos e dados da minha obra?",
       "faq.a4": "Os dados continuam seus, em padrões abertos internacionais. Nada fica preso em formato proprietário: você pode exportar planilhas de pendências, relatórios e levar os arquivos corrigidos para qualquer outra ferramenta.",
       "faq.q5": "O InfoBIM é gratuito?",
-      "faq.a5.before": "O núcleo do InfoBIM é de código aberto e gratuito para usar na sua máquina (infobim.me ou pip install infobim). O uso remoto depende de um provedor — hoje o",
+      "faq.a5.before": "O núcleo do InfoBIM é de código aberto e gratuito para usar na sua máquina (infobim.me ou pip install infobim). O uso remoto depende de um provedor - hoje o",
       "faq.a5.after": "oferece o ambiente online, implantação e suporte para equipes.",
       "footer.by": "por BRASIDATA CONSULTORIA EM ENGENHARIA E TECNOLOGIA",
       "footer.location": "Rio de Janeiro, Brasil",
@@ -226,7 +226,7 @@
       "d7.body": "Tasks, goals and milestones tied to the project.",
       "found.title": "Built on open foundations",
       "found.c1.title": "Open source",
-      "found.c1.body": "The InfoBIM core is free, open-source software. You can run it locally or connect to a remote provider — today the available provider is",
+      "found.c1.body": "The InfoBIM core is free, open-source software. You can run it locally or connect to a remote provider - today the available provider is",
       "found.c2.title": "Open standards",
       "found.c2.body": "Your project files stay in international open standards, never trapped inside a proprietary format.",
       "found.c3.title": "No lock-in",
@@ -234,7 +234,7 @@
       "start.title": "Get started",
       "start.lead": "In the browser, or on your machine.",
       "start.online.title": "Use online",
-      "start.online.body": "In the browser, with nothing to install. Remote use depends on a provider — today the available provider is",
+      "start.online.body": "In the browser, with nothing to install. Remote use depends on a provider - today the available provider is",
       "start.online.action": "Open the app",
       "start.local.title": "Use locally",
       "start.local.body": "On your machine, with the files on your computer.",
@@ -247,7 +247,7 @@
       "start.colab.action": "Open the notebook",
       "faq.title": "Questions",
       "faq.q1": "What is the difference between using it online and locally?",
-      "faq.a1": "Locally (infobim.me), everything runs directly on your machine without uploading project files to any server — and you can automate in Python with pip install infobim. Online (infobim.cloud), the project connects to a remote provider. Today the available provider is",
+      "faq.a1": "Locally (infobim.me), everything runs directly on your machine without uploading project files to any server - and you can automate in Python with pip install infobim. Online (infobim.cloud), the project connects to a remote provider. Today the available provider is",
       "faq.q2": "Do I need authoring software licenses to use InfoBIM?",
       "faq.a2": "No. Each designer keeps working in the software they already use and delivers files as usual. The management team opens, combines, views and checks everything in InfoBIM without buying authoring licenses.",
       "faq.q3": "Which project files can I bring together?",
@@ -255,7 +255,7 @@
       "faq.q4": "What happens to my project files and data?",
       "faq.a4": "Your data stays yours, in international open standards. Nothing is locked into a proprietary format: you can export issue spreadsheets and reports and take your corrected files to any other tool.",
       "faq.q5": "Is InfoBIM free?",
-      "faq.a5.before": "The InfoBIM core is open source and free to use on your own machine (infobim.me or pip install infobim). Remote use depends on a provider — today",
+      "faq.a5.before": "The InfoBIM core is open source and free to use on your own machine (infobim.me or pip install infobim). Remote use depends on a provider - today",
       "faq.a5.after": "provides the online environment, onboarding and support for teams.",
       "footer.by": "by BRASIDATA ENGINEERING",
       "footer.location": "Rio de Janeiro, Brazil",
@@ -351,7 +351,7 @@
       "d7.body": "Tareas, metas e hitos ligados al proyecto.",
       "found.title": "Construido sobre bases abiertas",
       "found.c1.title": "Código abierto",
-      "found.c1.body": "El núcleo de InfoBIM es software libre, desarrollado de forma abierta. Puede ejecutarlo en local o conectarse a un proveedor remoto — hoy el proveedor disponible es",
+      "found.c1.body": "El núcleo de InfoBIM es software libre, desarrollado de forma abierta. Puede ejecutarlo en local o conectarse a un proveedor remoto - hoy el proveedor disponible es",
       "found.c2.title": "Estándares abiertos",
       "found.c2.body": "Los archivos de su obra permanecen en estándares abiertos internacionales, sin depender de un formato propietario.",
       "found.c3.title": "Sin ataduras",
@@ -359,7 +359,7 @@
       "start.title": "Empezar",
       "start.lead": "En el navegador, o en su máquina.",
       "start.online.title": "Usar en línea",
-      "start.online.body": "En el navegador, sin instalar nada. El uso remoto depende de un proveedor — hoy el proveedor disponible es",
+      "start.online.body": "En el navegador, sin instalar nada. El uso remoto depende de un proveedor - hoy el proveedor disponible es",
       "start.online.action": "Abrir la aplicación",
       "start.local.title": "Usar localmente",
       "start.local.body": "En su máquina, con los archivos en su computadora.",
@@ -372,7 +372,7 @@
       "start.colab.action": "Abrir el notebook",
       "faq.title": "Preguntas frecuentes",
       "faq.q1": "¿Cuál es la diferencia entre usarlo en línea y en local?",
-      "faq.a1": "En local (infobim.me), todo funciona directamente en su máquina sin enviar los archivos de la obra a ningún servidor — y se puede automatizar en Python con pip install infobim. En línea (infobim.cloud), el proyecto se conecta a un proveedor remoto. Hoy el proveedor disponible es",
+      "faq.a1": "En local (infobim.me), todo funciona directamente en su máquina sin enviar los archivos de la obra a ningún servidor - y se puede automatizar en Python con pip install infobim. En línea (infobim.cloud), el proyecto se conecta a un proveedor remoto. Hoy el proveedor disponible es",
       "faq.q2": "¿Necesito comprar licencias de software de modelado para usar InfoBIM?",
       "faq.a2": "No. Cada proyectista sigue trabajando en el programa que ya usa y entrega los archivos como siempre. La gerenciadora abre, combina, visualiza y comprueba todo en InfoBIM sin depender de licencias de modelado.",
       "faq.q3": "¿Qué archivos de la obra puedo reunir en el mismo proyecto?",
@@ -380,7 +380,7 @@
       "faq.q4": "¿Qué pasa con los archivos y datos de mi obra?",
       "faq.a4": "Los datos siguen siendo suyos, en estándares abiertos internacionales. Nada queda atrapado en un formato propietario: puede exportar planillas de pendientes, informes y llevar sus archivos corregidos a cualquier otra herramienta.",
       "faq.q5": "¿InfoBIM es gratuito?",
-      "faq.a5.before": "El núcleo de InfoBIM es de código abierto y gratis para usar en su máquina (infobim.me o pip install infobim). El uso remoto depende de un proveedor — hoy",
+      "faq.a5.before": "El núcleo de InfoBIM es de código abierto y gratis para usar en su máquina (infobim.me o pip install infobim). El uso remoto depende de un proveedor - hoy",
       "faq.a5.after": "ofrece el entorno en línea, implantación y soporte para equipos.",
       "footer.by": "por BRASIDATA CONSULTORÍA EN INGENIERÍA Y TECNOLOGÍA",
       "footer.location": "Río de Janeiro, Brasil",
